@@ -1,0 +1,3 @@
+{"id":"demo-wal","title":"Write-Ahead Logging and Checkpoints","categories":"demo.db","abstract":"Write-ahead logging records changes before data pages are persisted. A checkpoint limits the amount of log that needs to be scanned during recovery."}
+{"id":"demo-replication","title":"Log Replication and Recovery","categories":"demo.db","abstract":"Replicas can replay ordered log entries after a node failure. Group commit amortizes synchronization overhead across several transactions."}
+{"id":"demo-cache","title":"Cache Eviction Policies","categories":"demo.sys","abstract":"Least recently used eviction discards an item based on the time of its last access."}
